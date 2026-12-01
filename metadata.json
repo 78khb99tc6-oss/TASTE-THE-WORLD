@@ -1,0 +1,8 @@
+{
+  "name": "Taste the World",
+  "description": "Discover. Cook. Share. Connect. An international social cooking platform connecting home cooks and chefs across cultures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
